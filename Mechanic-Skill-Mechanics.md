@@ -1,7 +1,7 @@
 ## Multiple Option
 
 * Attack Interval 1530ms
-* Missile 3 - Gatling 2 - Missile 3 - Gatling 2 - ...
+* Missile 3 - Gatling 5 - Missile 3 - Gatling 5 - ...
 
 ## Mech Carrier
 
