@@ -1,5 +1,3 @@
-# Mechanic Skill Mechanics
-
 ## Multiple Option
 
 * Attack Interval 1530ms
