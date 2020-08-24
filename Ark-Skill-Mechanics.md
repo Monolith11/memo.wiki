@@ -6,7 +6,7 @@ If you use the numerical value stated on the client as much as possible and assu
 * (Specter) Consume per tick 23
 ## Creeping Terror / Endless Agony
 These skills have the effect that the gauge doesn't decrease during keydown as explained on skill description.    
-In addition, it consumes 2 ticks worth of gauge at the end of the keydown, preventing gauge consumption on the next tick.  
+In addition, it consumes 2 ticks worth of gauge at the end of the keydown and preventing gauge consumption on the next tick.  
 Therefore, it's actually an additional consumption of 1 tick worth.
 
 # Skill linking
