@@ -5,4 +5,5 @@
 
 ## Blossom
 
-420ms, AS not applied
+* Action delay 420ms, AS not applied
+* 1410ms for stop & spin
