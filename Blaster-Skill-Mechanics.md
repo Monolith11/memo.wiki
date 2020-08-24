@@ -1,32 +1,30 @@
-will translate later
-
-# チャージスキル
+# Charge Skill
 ## Bobbing / Weaving / Hammer Smash
-ブラスターにはチャージ可能なスキルが存在し、それらのBase Charge Timeは480msです。  
-この数値は、Charge Masteryにより減少させることができ、Advanced Charge Mastery Level 20で40%減少します。  
+Blasters have chargeable skills with Base Charge Time of 480ms. 
+This number can be reduced by Charge Mastery and will be reduced by 40% with Advanced Charge Mastery Level 20.
 `480 * (1 - 0.4) = 288 -> rounded up to 300`  
   
-フルチャージしたスキルで他のスキルをキャンセルすることができますが、後述します。
+You can cancel other skills with a fully charged skill, as described later.
 
 ## Hyper Magnum Punch
-Hyper Magnum Punchはチャージが可能なスキルですが、一般的なキーダウンスキルと同じように動作します。  
-よって、キーダウンを開始すると他の行動が不能になります。また、キーダウン中はガード判定が付与されます。  
-毎秒チャージ段階が増加しますが、このチャージ時間をCharge Masteryの効果で減少させることはできません。
+Hyper Magnum Punch is a chargeable skill, but it works just like typical keydown skills.  
+Therefore, when you start keydown, other actions are disabled. Also, Charge Mastery's **Guard Effect** is added during key down.  
+The charge phase increases every second, but this charge time is not reduced by the effect of Charge Mastery.
 
 # Skill linking
-ブラスターのスキル連携は他のスキルでもよく用いられる**skipActionFrame**と、チャージによる強制キャンセルが存在します。  
-厳密には**rwCancelInfo.x.cancelFrame**として設定されており、一部異なる仕様となっています。
-* 連携可能となるFrameを変化させることができる
-* 先行入力ができない
+Blaster's skill linking is using **skipActionFrame**, which is often used in other skills, and forced cancellation by fully charged skills.  
+Strictly speaking, it is set as **rwCancelInfo.x.cancelFrame**, and some specifications are different.
+* The frame that can be linked can be changed
+* Can't be pre-inputted
+
 ## cancelFrame
-Combo Training IIを習得すると、5段階ごとにスキルの連携速度を1段階増加、10段階で2段階増加させます。  
-この効果は**cancelFrame**の数値を減少させます。  
-つまり、連携の速度が増加します。  
+If you learn Combo Training II, it will increase the skill linking speed by 1 stage every 5 stacks and 2 stages by 10 stacks.  
+This effect reduces the value of **cancelFrame**.  
   
-### 例
-マグナムパンチ→ダブルファングと連携する時、マグナムパンチのcancelFrameは4です。  
-Combo Trainningにより2段階減少して、cancelFrameは2となります。  
-マグナムパンチのアニメーションは次の通りです。  
+### Example
+When linking from Magnum Punch to Double Fang, Magnum Punch's **cancelFrame** is 4. 
+Combo Training reduces it by 2, and the **cancelFrame** becomes 2.  
+The animation of Magnum Punch is as follows.  
 RWgauntletPunch
 |Frame|Delay|
 |---:|---:|
@@ -37,22 +35,22 @@ RWgauntletPunch
 |4|120|
 |5|60|
 
-cancelFrameが2なので、Frame 0-1を合計し、Base Delayは210となります。  
-これに攻撃速度が適用され、AS2なら180、AS0なら150となります。
+Since cancelFrame is 2, sum of frame 0-1(90+120=210) is used for Base Delay.  
+Then attack speed is applied to this, so 180ms with AS2, 150ms with AS0.
 
-## チャージキャンセル
-フルチャージしたスキルで他のスキルをキャンセルすることができます。  
-ただし、条件があり、一部のスキルはキャンセルすることができません。  
-条件とは、キャンセルしたいスキルを使用してから150ms以上経過していることです。  
+## Charge Cancel
+You can cancel other skills with a fully charged skill. 
+However, there are certain conditions and some skills cannot be canceled.  
+The condition is that you have used the skill you want to cancel for more than 150ms.  
 
-また、チャージスキルを使用すると以下のディレイが発生します。
-* チャージスキルのキーを話した後、同じスキルがチャージ開始可能になるまでの時間 30ms
-* Bobbing/Weavingをジャンプキャンセルした直後、攻撃スキル使用不可な時間 110ms
-* Hammer Smashを使用した瞬間から300(not confirmed)-510msの間は他のスキル使用不可(pingに依存)
-これらのディレイは同時に発生します。
+In addition, the use of charge skills will cause the following delays.
+* After releasing the charge skill key, same skill can't be start charging for 30ms
+* After jump canceling Bobbing/Weaving, other attack skills cannot be used for 110ms
+* From the moment you use Hammer Smash, other attack skills cannot be used for 300(not confirmed)-510ms (or more depends on ping)
+These delays occur at the same time.
 
 # Skill Combo
-前述の仕様を踏まえ、スキルコンボの説明をします。AS2基準とします。
+Based on the above specifications, I will explain the skill combo. Based on AS2.
 ## Magnum Punch - Double Fang Combo
 |Time|Action|Condition|
 |---:|---|---|
@@ -61,10 +59,10 @@ cancelFrameが2なので、Frame 0-1を合計し、Base Delayは210となりま�
 |260|Double Fang||
 |300||Bobbing/Weaving Fully Charged|
 |410|Bobbing/Weaving release||
-|410|Jump Cancel|30msの間チャージ開始不可及び110msの間攻撃スキル使用不可|
+|410|Jump Cancel|Charge cannot be started for 30ms and attack skill cannot be used for 110ms|
 |440|Back to first line|Now you can charge|
 
-410の時点から110msカウントするので、最初の行に戻った後、80ms経過すると次のスキルを使用することができます。
+It counts 110ms from the point of 410, so after returning to the first line, after 80ms will allow you to use the next skill.
 
 ## Shockwave Punch combo
 |Time|Action|Condition|
@@ -72,8 +70,8 @@ cancelFrameが2なので、Frame 0-1を合計し、Base Delayは210となりま�
 |0|Bobbing/Weaving Start Charging||
 |80|Shockwave Punch||
 |230|Bobbing/Weaving release||
-|230|Jump Cancel|30msの間チャージ開始不可及び110msの間攻撃スキル使用不可|
+|230|Jump Cancel|Charge cannot be started for 30ms and attack skill cannot be used for 110ms|
 |260|Back to first line|Now you can charge|
 
-Shockwave PunchにはBobbing/Weavingへ連携するための情報が設定されており、90ms経過で連携できるはずですが、どうやら機能していないようです。  
-しかし、フルチャージでなくてもキャンセル可能なため、キャンセルの最低ディレイ150msが設定されているものと考えられます。
+Shockwave Punch has the information for linking to Bobbing/Weaving, and should be able to link after 90ms, but it seems that it's not functioning correctly.  
+However, since it's possible to cancel even if it's not fully charged, we can consider that the minimum delay of cancellation is 150 ms.
