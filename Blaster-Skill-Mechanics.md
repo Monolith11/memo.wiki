@@ -1,7 +1,7 @@
 # Charge Skill
 ## Bobbing / Weaving / Hammer Smash
-Blasters have chargeable skills with Base Charge Time of 480ms. 
-This number can be reduced by Charge Mastery and will be reduced by 40% with Advanced Charge Mastery Level 20.
+Blasters have chargeable skills with Base Charge Time of 480ms.  
+This number can be reduced by Charge Mastery and will be reduced by 40% with Advanced Charge Mastery Level 20.  
 `480 * (1 - 0.4) = 288 -> rounded up to 300`  
   
 You can cancel other skills with a fully charged skill, as described later.
@@ -22,7 +22,7 @@ If you learn Combo Training II, it will increase the skill linking speed by 1 st
 This effect reduces the value of **cancelFrame**.  
   
 ### Example
-When linking from Magnum Punch to Double Fang, Magnum Punch's **cancelFrame** is 4. 
+When linking from Magnum Punch to Double Fang, Magnum Punch's **cancelFrame** is 4.  
 Combo Training reduces it by 2, and the **cancelFrame** becomes 2.  
 The animation of Magnum Punch is as follows.  
 RWgauntletPunch
@@ -47,6 +47,7 @@ In addition, the use of charge skills will cause the following delays.
 * After releasing the charge skill key, same skill can't be start charging for 30ms
 * After jump canceling Bobbing/Weaving, other attack skills cannot be used for 110ms
 * From the moment you use Hammer Smash, other attack skills cannot be used for 300(not confirmed)-510ms (or more depends on ping)
+
 These delays occur at the same time.
 
 # Skill Combo
