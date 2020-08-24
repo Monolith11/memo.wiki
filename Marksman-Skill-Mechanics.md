@@ -1,1 +1,3 @@
-a
+# Freezer
+The Freezer has a range of 280, but once started attack, it will continue to attack for at least 400 distances.
+So you can incorporate Freezer into Marksman's damage calculation.
