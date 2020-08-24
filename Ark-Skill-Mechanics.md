@@ -1,5 +1,3 @@
-will translate later
-
 # Gauge
 If you use the numerical value stated on the client as much as possible and assume the following specifications, you can get almost the same result as the actual game play.  
 * Maximum Gauge 1000
