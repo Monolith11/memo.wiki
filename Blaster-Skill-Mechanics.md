@@ -74,5 +74,6 @@ It counts 110ms from the point of 410, so after returning to the first line, aft
 |230|Jump Cancel|Charge cannot be started for 30ms and attack skill cannot be used for 110ms|
 |260|Back to first line|Now you can charge|
 
+It counts 110ms from the point of 230, so after returning to the first line, after 80ms will allow you to use the next skill.  
 Shockwave Punch has the information for linking to Bobbing/Weaving, and should be able to link after 90ms, but it seems that it's not functioning correctly.  
 However, since it's possible to cancel even if it's not fully charged, we can consider that the minimum delay of cancellation is 150 ms.
