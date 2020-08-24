@@ -18,7 +18,7 @@ Strictly speaking, it is set as **rwCancelInfo.x.cancelFrame**, and some specifi
 * Can't be pre-inputted
 
 ## cancelFrame
-If you learn Combo Training II, it will increase the skill linking speed by 1 stage every 5 stacks and 2 stages by 10 stacks.  
+If you learn Combo Training II, it will increase the skill linking speed by 1 stage every 5 stacks, so increased by 2 stages with 10 stacks.  
 This effect reduces the value of **cancelFrame**.  
   
 ### Example
