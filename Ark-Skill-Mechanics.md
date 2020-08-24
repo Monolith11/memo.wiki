@@ -34,7 +34,7 @@ The original delay and **cancelableTime** are as follows.
 |Endless Agony(finish)|1590|1200|1020|1050|
 
 For some skills, Final Delay is shorter than **cancelableTime**, making it impossible to linking. (No real harm)  
-In addition, from the test results, it seems that **Battle Frenzy.z(210)** is added to base **cancelableTime** for Plane Charge Drive and Endless Dream.
+In addition, from the test results, it seems that **Battle Frenzy.z(210)** is added to base **cancelableTime** for Plane Charge Drive and Ominous Dream/Vivid Dream/Endless Dream.
 And reduced by 70 * Battle Frenzy stacks.  
 The formula for calculating the actual **cancelableTime** is as follows.  
 Plain Charge Drive: `240 + 210 - 70 * stack`  
