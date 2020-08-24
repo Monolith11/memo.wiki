@@ -8,7 +8,7 @@ You can cancel other skills with a fully charged skill, as described later.
 
 ## Hyper Magnum Punch
 Hyper Magnum Punch is a chargeable skill, but it works just like typical keydown skills.  
-Therefore, when you start keydown, other actions are disabled. Also, Charge Mastery's **Guard Effect** is added during key down.  
+Therefore, when you start keydown, other actions are disabled. Also, Charge Mastery's **Guard Effect** is added during keydown.  
 The charge phase increases every second, but this charge time is not reduced by Charge Mastery.
 
 # Skill linking
