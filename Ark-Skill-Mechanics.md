@@ -24,21 +24,21 @@ The original delay and **cancelableTime** are as follows.
 |Gust Charge Drive|600|450|390|570|
 |Abyss Charge Drive|810|630|510|720|
 |Specter|||||
-|Endless Ominous Dream 1,2|720|540|450|240|
-|Endless Ominous Dream 3|720|540|450|180|
+|Ominous Dream/Vivid Dream|720|540|450|240|
+|Endless Dream|720|540|450|180|
 |Grievous Wound|630|480|450|500|
 |Tenacious Instinct|720|540|420|560|
 |Insatiable Hunger|990|750|450|660|
 |Creeping Terror(finish)|750|570|480|360|
 |Unbridled Chaos|1080|810|690|720|
-|Endless Agony|1590|1200|1020|1050|
+|Endless Agony(finish)|1590|1200|1020|1050|
 
-In addition, from the test results, it seems that **Battle Frenzy.z(210)** is added to base **cancelableTime** for Plane Charge Drive and Endless Ominous Dream.
+In addition, from the test results, it seems that **Battle Frenzy.z(210)** is added to base **cancelableTime** for Plane Charge Drive and Endless Dream.
 And reduced by 70 * Battle Frenzy stacks.  
 The formula for calculating the actual **cancelableTime** is as follows.  
 Plain Charge Drive: `240 + 210 - 70 * stack`  
-Endless Ominous Dream 1,2: `240 + 210 - 70 * stack`  
-Endless Ominous Dream 3: `180 + 210 - 70 * stack`  
+Ominous Dream/Vivid Dream: `240 + 210 - 70 * stack`  
+Endless Dream: `180 + 210 - 70 * stack`  
   
 Isn't it a penalty to learn Battle Frenzy? You may think that, but be assured that such a thing will not occur in actual play.
 Apparently, the **+210** part is hard coded.
