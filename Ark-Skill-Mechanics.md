@@ -35,7 +35,7 @@ The original delay and **cancelableTime** are as follows.
 
 In addition, from the test results, it seems that **Battle Frenzy.z(210)** is added to base **cancelableTime** for Plane Charge Drive and Endless Ominous Dream.
 And reduced by 70 * Battle Frenzy stacks.  
-The formula for calculating the delay is as follows.  
+The formula for calculating the actual **cancelableTime** is as follows.  
 Plain Charge Drive: `240 + 210 - 70 * stack`  
 Endless Ominous Dream 1,2: `240 + 210 - 70 * stack`  
 Endless Ominous Dream 3: `180 + 210 - 70 * stack`  
