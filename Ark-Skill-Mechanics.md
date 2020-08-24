@@ -33,6 +33,7 @@ The original delay and **cancelableTime** are as follows.
 |Unbridled Chaos|1080|810|690|720|
 |Endless Agony(finish)|1590|1200|1020|1050|
 
+For some skills, Final Delay is shorter than cancelable Time, making it impossible to linking. (No real harm)  
 In addition, from the test results, it seems that **Battle Frenzy.z(210)** is added to base **cancelableTime** for Plane Charge Drive and Endless Dream.
 And reduced by 70 * Battle Frenzy stacks.  
 The formula for calculating the actual **cancelableTime** is as follows.  
