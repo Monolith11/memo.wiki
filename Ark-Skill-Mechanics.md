@@ -11,7 +11,7 @@ Therefore, it's actually an additional consumption of 1 tick worth.
 
 # Skill linking
 Ark's skill linking is implemented with **cancelableTime**, not **skipActionFrame** like common skill linking.  
-The linking using **cancelableTime** is that skills become possible to cancel after the time of **cancelableTime** has passed after using the skill regardless of the attack speed. (Pre-input is impossible)
+The linking using **cancelableTime** is that skills become possible to cancel after the time of **cancelableTime** has passed after using the skill regardless of the attack speed. (Pre-input is impossible)  
 The original delay and **cancelableTime** are as follows.  
 
 |Skill Name|Base Delay|Final Delay(AS2)|Final Delay(AS0)|cancelableTime|
