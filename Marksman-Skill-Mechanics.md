@@ -10,7 +10,7 @@ Charged Arrow can cancel other skill's delay.
 Need confirmation
 ||Sniping|Long Range True Shot|True Sniping|Split Arrow|Charged Arrow|Full Burst Shot|Freezer|Arrow Illusion|Evolve|Guided Arrow|Spider in Mirror 1|Spider in Mirror 2|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Final Attack|O|O|X|X|X|O|X|X|X|X|X|X|
+|Final Attack|O|X|X|X|X|O|X|X|X|X|X|X|
 |Mortal Blow|O|O|O|X|O|O|X|X|X|O|O|X|
 |Split Arrow|O|X|X|-|X|O|X|X|X|X|X|X|
 |Distancing Sense|O|O|O|O|O|O|X|X|X|X|O|X|
