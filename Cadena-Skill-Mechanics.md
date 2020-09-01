@@ -1,6 +1,6 @@
 # Scimitar
-When used while on the ground or in the air, different skill is activated.
-Ground: Rushes for certain distance. Can cancel this moving by inputting Stroke and Scimitar.
+When used while on the ground or in the air, different skill is activated.  
+Ground: Rushes for certain distance. Can cancel this moving by inputting Stroke and Scimitar.  
 Air: Teleports for certain distance. Can't cancel this moving. After this, better use Chain for risk management.
 
 # Chain Arts: Maelstrom
