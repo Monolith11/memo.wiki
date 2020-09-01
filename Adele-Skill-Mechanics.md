@@ -5,10 +5,10 @@
 
 ## Gathering
 
-* After used Gathering, your other skills are disabled for 690ms
-* 1230ms(?) for stop & fly
+* After used Gathering, your other skills are disabled for 630ms
+* 690ms for stop & fly
 
 ## Blossom
 
 * Action delay 420ms, AS not applied
-* 1410ms for stop & spin
+* 2010ms for stop & spin & spread
