@@ -3,7 +3,7 @@ Skill Name | Condition
 --- | ---
 Wingdagger | each hit
 Bomb | it has delay for explode
-Bat | each hit (theoretically only first hit)
+Bat | only first hit
 Tough Hustle | ?
 Takedown | ?
 
