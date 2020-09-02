@@ -1,3 +1,11 @@
+# Stroke 1 Final Damage for continuously attack skills
+Skill Name | Condition
+--- | ---
+Wingdagger | only first hit
+Bat | only first hit
+Tough Hustle | ?
+Takedown | ?
+
 # Scimitar
 When used while on the ground or in the air, different skill is activated.  
 Ground: Rushes for certain distance. Can cancel this moving by inputting Stroke and Scimitar.  
