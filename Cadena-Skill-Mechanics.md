@@ -1,8 +1,8 @@
 # Stroke 1 Final Damage for continuously attack skills
 Skill Name | Condition
 --- | ---
-Wingdagger | only first hit
-Bat | only first hit
+Wingdagger | each hit
+Bat | each hit (theoretically only first hit)
 Tough Hustle | ?
 Takedown | ?
 
