@@ -5,7 +5,7 @@ Wingdagger | each hit
 Bomb | it has delay for explode
 Bat | only first hit
 Tough Hustle | ?
-Takedown | ?
+Takedown | only first hit
 
 # Scimitar
 When used while on the ground or in the air, different skill is activated.  
