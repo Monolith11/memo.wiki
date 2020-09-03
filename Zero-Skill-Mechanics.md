@@ -21,7 +21,6 @@ b12 | Power Stamp (Shockwave) | Normal | Beta
 b12 | Power Stamp (Shockwave) | Assist | Beta
 b22 | Throwing Weapon | Normal | Current
 b22 | Throwing Weapon | Assist | Current
-b43 | Earth Break (Shockwave) | Assist | Beta
 b43 | Earth Break (Electric Area) | Normal | Current
 b43 | Earth Break (Electric Area) | Assist | Current
 sr | Shadow Rain | Normal | Current
