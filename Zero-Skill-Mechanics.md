@@ -5,18 +5,24 @@ Refer to: Alpha / Beta / Current
 Code | Skill Name | Condition | Refer to
 --- | --- | --- | ---
 a13 | Shadow Strike (Projectile) | Normal | Current
-a22 | Spin Cutter (Projectile) | Both | Alpha
+a22 | Spin Cutter (Projectile) | Normal | Alpha
+a22 | Spin Cutter (Projectile) | Assist | Alpha
 a31 | Rolling Curve (Projectile) | Normal | Impossible to check(so Alpha)
 a31 | Rolling Curve (Projectile) | Assist | Alpha (and hit twice)
 a32 | Rolling Assaulter (Projectile) | Normal | Impossible to check(so Alpha)
 a32 | Rolling Assaulter (Projectile) | Assist | Alpha (and hit twice, fires twice)
-a41 | Wind Cutter (Tornado) | Both | Current
-a43 | Storm Break (Tornado) | Both | Current
-a43 | Storm Break (Electric Area) | Both | Current
+a41 | Wind Cutter (Tornado) | Normal | Current
+a41 | Wind Cutter (Tornado) | Assist | Current
+a43 | Storm Break (Tornado) | Normal | Current
+a43 | Storm Break (Tornado) | Assist | Current
+a43 | Storm Break (Electric Area) | Normal | Current
+a43 | Storm Break (Electric Area) | Assist | Current
 b12 | Power Stamp (Shockwave) | Assist | Beta
-b22 | Throwing Weapon | Both | Current
+b22 | Throwing Weapon | Normal | Current
+b22 | Throwing Weapon | Assist | Current
 b43 | Earth Break (Shockwave) | Assist | Beta
-b43 | Earth Break (Electric Area) | Both | Current
+b43 | Earth Break (Electric Area) | Normal | Current
+b43 | Earth Break (Electric Area) | Assist | Current
 sr | Shadow Rain | Normal | Current
 51 | Limit Break | Normal | Current
 52 | Joint Attack | Normal | Current
