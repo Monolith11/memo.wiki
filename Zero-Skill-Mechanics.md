@@ -13,7 +13,7 @@ Rolling Assaulter (Projectile) | Assist | Alpha (and hit twice, fires twice)
 Wind Cutter (Tornado) | Both | Current
 Storm Break (Tornado) | Both | Current
 Storm Break (Electric Area) | Both | Current
-Power Stamp (Shockwave) | Both | Beta
+Power Stamp (Shockwave) | Assist | Beta
 Throwing Weapon | Both | Current
 Earth Break (Shockwave) | Assist | Beta
 Earth Break (Electric Area) | Both | Current
