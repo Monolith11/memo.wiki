@@ -2,7 +2,7 @@
 Condition: Normal Cast / Assist  
 Refer to: Alpha / Beta / Current
 
-# | Skill Name | Condition | Refer to
+Code | Skill Name | Condition | Refer to
 --- | --- | --- | ---
 a13 | Shadow Strike (Projectile) | Normal | Current
 a22 | Spin Cutter (Projectile) | Both | Alpha
