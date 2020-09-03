@@ -5,8 +5,7 @@ Refer to: Alpha / Beta / Current
 Skill Name | Condition | Refer to
 --- | --- | ---
 Shadow Strike (Projectile) | Normal | Current
-Spin Cutter (Projectile) | Normal | Alpha
-Spin Cutter (Projectile) | Assist | Current
+Spin Cutter (Projectile) | Both | Alpha
 Rolling Curve (Projectile) | Normal | Impossible to check(so Alpha)
 Rolling Curve (Projectile) | Assist | Alpha (and hit twice)
 Rolling Assaulter (Projectile) | Normal | Impossible to check(so Alpha)
