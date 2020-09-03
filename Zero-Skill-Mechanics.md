@@ -17,6 +17,7 @@ a43 | Storm Break (Tornado) | Normal | Current
 a43 | Storm Break (Tornado) | Assist | Current
 a43 | Storm Break (Electric Area) | Normal | Current
 a43 | Storm Break (Electric Area) | Assist | Current
+b12 | Power Stamp (Shockwave) | Normal | Beta
 b12 | Power Stamp (Shockwave) | Assist | Beta
 b22 | Throwing Weapon | Normal | Current
 b22 | Throwing Weapon | Assist | Current
