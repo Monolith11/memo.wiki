@@ -33,6 +33,7 @@ sr | Shadow Rain | Normal | Current
 Assist delay has additional 60ms to pre delay for every skill cast.  
 e.g. b41 b42 b43 will have an additional 180ms delay.  
 
+a11 and a12 has longer delay(need to check)  
 b31 seems have 1350(not included +60) base delay and affected by attack speed  
 b32 always have 630(not included +60) delay  
 
