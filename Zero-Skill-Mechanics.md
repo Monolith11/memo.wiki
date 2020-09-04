@@ -67,3 +67,10 @@ time | skill | time | skill
 # Critical Bind / Divine Leer
 Critical Bind is not applied if skills used as assist.  
 Divine Leer is applied if skills used as assist.
+
+# Delay Cancel
+1. Make assist cooldown
+1. Use skill
+1. After assist cooldown ends, you can cancel delay by using assist
+
+Cancelable skills: Any skill, except for Joint Attack(maybe)
