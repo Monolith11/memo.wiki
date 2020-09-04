@@ -30,7 +30,7 @@ sr | Shadow Rain | Normal | Current
 54 | Ego Weapon | Normal | ?
 
 # Assist Delay
-Assist delay has current character's AS reduce.  
+Assist's AS is based on their own weapon, but reduced by current character's AS reduce value.  
 e.g.  
 Alpha's assist AS have 6 - 2(from Beta's sword mastery) - other buffs  
 Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs  
@@ -40,25 +40,25 @@ e.g. b41 b42 b43 will have an additional 180ms delay.
 
 a11, b11, a21, b21, a31, b31, a41, a42, b41 doesn't apply skipActionFrame.  
 However, skills has property that called as "isAuto", can apply skipActionFrame as well.  
-b32 always have 630(not included +60) delay.  
+b32 always have 630(not included +60) delay. (Couldn't find any reason)  
 
-with as2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
+with AS2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
 
 time | skill | time | skill
 --- | --- | --- | ---
 0 | a41 | 0 | b41 pre delay
  | | | 60 | b41
 420 | a42 | |
- | | | 600 | b42 pre delay
- | | | 660 | b42
- | | | 1020 | b42(Shockwave)
+ | | | 690 | b42 pre delay
+ | | | 750 | b42
 1050 | a43 | |
- | | | 1230 | b43 pre delay
- | | | 1290 | b43
+ | | | 1110 | b42(Shockwave)
+ | | | 1320 | b43 pre delay
+ | | | 1380 | b43
 1740 | end of a43 | |
- | | | 1920 | b43(Shockwave)
- | | | 1920 | b43(Electric Area)
- | | | 2310 | end of b43
+ | | | 2070 | b43(Shockwave)
+ | | | 2070 | b43(Electric Area)
+ | | | 2460 | end of b43
 
 # Assist Time
 2.6s Assistable duration  
