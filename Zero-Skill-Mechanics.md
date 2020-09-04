@@ -28,3 +28,10 @@ sr | Shadow Rain | Normal | Current
 52 | Joint Attack | Normal | Current
 53 | Shadow Flash | Normal | Current
 54 | Ego Weapon | Normal | ?
+
+# Assist Delay
+Assist delay has additional 60ms for every skill cast.  
+e.g. b41 b42 b43 will have an additional 180ms delay.  
+  
+b31 seems have 1350(not included +60) base delay and affected by attack speed
+b32 always have 630(not included +60) delay
