@@ -51,11 +51,11 @@ time | skill | time | skill
 420 | a42 | |
  | | | 690 | b42 pre delay
  | | | 750 | b42
-1050 | a43 | |
+900 | a43 | |
  | | | 1110 | b42(Shockwave)
  | | | 1320 | b43 pre delay
  | | | 1380 | b43
-1740 | end of a43 | |
+1590 | end of a43 | |
  | | | 2070 | b43(Shockwave)
  | | | 2070 | b43(Electric Area)
  | | | 2460 | end of b43
