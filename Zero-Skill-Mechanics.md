@@ -33,8 +33,11 @@ sr | Shadow Rain | Normal | Current
 Assist delay has additional 60ms to pre delay for every skill cast.  
 e.g. b41 b42 b43 will have an additional 180ms delay.  
 
-a11 and a12 has longer delay(need to check)  
-b31 seems have 1350(not included +60) base delay and affected by attack speed  
+Assist delay has current character's AS reduce.  
+e.g. Alpha's assist AS have 6 - 2(from Beta's sword mastery) - other buffs
+e.g. Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs
+
+b31 doesn't apply skipActionFrame  
 b32 always have 630(not included +60) delay  
 
 with as2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
