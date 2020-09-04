@@ -57,3 +57,7 @@ time | skill | time | skill
  | | | 1920 | b43(Shockwave)
  | | | 1920 | b43(Electric Area)
  | | | 2310 | end of b43
+
+# Critical Bind / Divine Leer
+Critical Bind is not applied if skills used as assist.  
+Divine Leer is applied if skills used as assist.
