@@ -39,7 +39,7 @@ Assist delay has additional 60ms to pre delay for every skill cast.
 e.g. b41 b42 b43 will have an additional 180ms delay.  
 
 a11, b11, a21, b21, a31, b31, a41, a42, b41 doesn't apply skipActionFrame.  
-However, skills has property that called as "isAuto", can apply skipActionFrame as well.
+However, skills has property that called as "isAuto", can apply skipActionFrame as well.  
 b32 always have 630(not included +60) delay.  
 
 with as2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
@@ -61,7 +61,7 @@ time | skill | time | skill
  | | | 2310 | end of b43
 
 # Assist Time
-2.6s Assistable duration
+2.6s Assistable duration  
 3.1s cooldown
 
 # Critical Bind / Divine Leer
