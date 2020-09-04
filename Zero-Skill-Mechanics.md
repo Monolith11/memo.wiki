@@ -37,6 +37,7 @@ Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs
 
 a21, b21, a31, b31 doesn't apply skipActionFrame  
 b32 always have 630(not included +60) delay  
+need to check a11 a12 a41 a42 a43 b41 b42 b43 delay again
 
 Assist delay has additional 60ms to pre delay for every skill cast.  
 e.g. b41 b42 b43 will have an additional 180ms delay.  
