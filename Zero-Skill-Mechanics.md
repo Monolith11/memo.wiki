@@ -30,16 +30,16 @@ sr | Shadow Rain | Normal | Current
 54 | Ego Weapon | Normal | ?
 
 # Assist Delay
-Assist delay has additional 60ms to pre delay for every skill cast.  
-e.g. b41 b42 b43 will have an additional 180ms delay.  
-
 Assist delay has current character's AS reduce.  
-e.g. Alpha's assist AS have 6 - 2(from Beta's sword mastery) - other buffs
-e.g. Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs
+e.g.  
+Alpha's assist AS have 6 - 2(from Beta's sword mastery) - other buffs  
+Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs  
 
 b31 doesn't apply skipActionFrame  
 b32 always have 630(not included +60) delay  
 
+Assist delay has additional 60ms to pre delay for every skill cast.  
+e.g. b41 b42 b43 will have an additional 180ms delay.  
 with as2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
 
 time | skill | time | skill
