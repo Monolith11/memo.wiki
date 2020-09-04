@@ -35,7 +35,7 @@ e.g.
 Alpha's assist AS have 6 - 2(from Beta's sword mastery) - other buffs  
 Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs  
 
-b31 doesn't apply skipActionFrame  
+a21, b21, a31, b31 doesn't apply skipActionFrame  
 b32 always have 630(not included +60) delay  
 
 Assist delay has additional 60ms to pre delay for every skill cast.  
