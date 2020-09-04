@@ -30,8 +30,26 @@ sr | Shadow Rain | Normal | Current
 54 | Ego Weapon | Normal | ?
 
 # Assist Delay
-Assist delay has additional 60ms for every skill cast.  
+Assist delay has additional 60ms to pre delay for every skill cast.  
 e.g. b41 b42 b43 will have an additional 180ms delay.  
-  
-b31 seems have 1350(not included +60) base delay and affected by attack speed
-b32 always have 630(not included +60) delay
+
+b31 seems have 1350(not included +60) base delay and affected by attack speed  
+b32 always have 630(not included +60) delay  
+
+with as2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
+
+time | skill | time | skill
+--- | --- | --- | ---
+0 | a41 | 0 | b41 pre delay
+ | | | 60 | b41
+420 | a42 | |
+ | | | 600 | b42 pre delay
+ | | | 660 | b42
+ | | | 1020 | b42(Shockwave)
+1050 | a43 | |
+ | | | 1230 | b43 pre delay
+ | | | 1290 | b43
+ | | | 1920 | b43(Shockwave)
+ | | | 1920 | b43(Electric Area)
+1740 | end of a43 | |
+ | | | 2310 | end of b43
