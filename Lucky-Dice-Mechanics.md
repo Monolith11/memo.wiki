@@ -20,7 +20,7 @@ Number | Weight
 Buccaneer, Cosair only.  
 Name | Effect
 --- | ---
-One More Chance | If failed to proc Double Lucky Dice, next roll's 1,2,3 weight become 0
+One More Chance | If failed to proc Double Lucky Dice, 40% chance to cooldown is not applied. **100%** chance to next roll's 1,2,3 weight become 0.
 Extra Number | Adds Number 7
 Enhance | Increase weight for 4,5,6
 
