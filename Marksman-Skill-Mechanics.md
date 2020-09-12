@@ -13,8 +13,8 @@ Need confirmation
 |Final Attack|O|-|X|X|X|X|O|X|X|X|
 |Mortal Blow|O|X|O|O|X|O|O|O|X|O|
 |Split Arrow|O|-|-|-|-|X|O|-|-|-|
-|Distancing Sense|O|O|O|O|O|O|O|X|X|O|
-|Weakness Finding|O|O|O|O|O|O|O|X|X|O|
-|Lastman Standing|O|O|O|O|O|O|O|X|X|O|
+|Distancing Sense|O|O|O|O|O|O|O|X|X|X|
+|Weakness Finding|O|O|O|O|O|O|O|X|X|X|
+|Lastman Standing|O|O|O|O|O|O|O|X|X|X|
 |Additional Bolt|O|X|O|O|O|O|O|X|X|X|
 |Confirmed|||||||||||
