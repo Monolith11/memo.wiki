@@ -27,7 +27,7 @@ sr | Shadow Rain | Normal | Current
 51 | Limit Break | Normal | Current
 52 | Joint Attack | Normal | Current
 53 | Shadow Flash | Normal | Current
-54 | Ego Weapon | Normal | ?
+54 | Ego Weapon | Normal | Current
 
 # Assist Delay
 Assist's AS is based on their own weapon, but reduced by current character's AS reduce value.  
