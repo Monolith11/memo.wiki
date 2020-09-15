@@ -1,7 +1,7 @@
 # Blizzard Tempest
 After 1020ms apply debuff and every 1020ms refreshes visual of stack count.  
 Attack count is `4 + (stacks - 1)` not `4 * stacks` like description.  
-Adds internal stack each hit except for final attack.  
+Adds internal stack for each hit except for final attack.  
 
 * Even Ice Block can cause stack.
 
