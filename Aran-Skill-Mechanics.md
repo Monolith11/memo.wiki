@@ -10,3 +10,19 @@ Ice Block will trigger every certain skills(almost every direct attack skills) h
 
 * Hunter's Targetting cause 5 hit
 * Brandish Maha cause 2 hit
+
+## Ice Block triggering skills
+
+* Smash Swing
+* Combo Smash
+* Final Blow
+* Final Charge
+* Final Toss
+* Rolling Spin
+* Judgement
+* Gathering Catcher
+* Beyonder
+* Storm of Fear
+* Hunter's targeting
+* Brandish Maha
+* Fenrir Crush
