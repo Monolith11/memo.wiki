@@ -4,7 +4,7 @@ Skill Name | Condition
 Wingdagger | each hit
 Bomb | it has delay for explode
 Bat | only first hit
-Tough Hustle | ?
+Tough Hustle | only first hit
 Takedown | only first hit
 
 # Scimitar
