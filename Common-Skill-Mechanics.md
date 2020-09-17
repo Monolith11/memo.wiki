@@ -1,5 +1,5 @@
 # Overload Mana
-Overload Mana consumes 2% maximum MP or 0.5% maximum HP for no-mana class.
+Overload Mana consumes 2% of maximum MP or 0.5% of maximum HP for no-mana class.
 Type | Consume Timing
 --- | ---
 Standard skills | per cast
