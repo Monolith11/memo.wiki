@@ -1,6 +1,6 @@
 # Overload Mana
 Overload Mana consumes 2% maximum MP or 0.5% maximum HP for no-mana class.
-Type | Condition
+Type | Consume Timing
 --- | ---
 Standard skills | per cast
 Keydown skills | per hit
