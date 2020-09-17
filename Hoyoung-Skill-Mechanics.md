@@ -1,5 +1,5 @@
 # Elemental Skills
-ELemental skills have additional delay.  
+Elemental skills have additional delay for some reason.  
 Non-Heaven skills +30ms  
 Heaven skills +60ms
 
