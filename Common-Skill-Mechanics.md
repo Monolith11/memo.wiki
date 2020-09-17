@@ -1,6 +1,6 @@
 # Overload Mana
 Overload Mana consumes 2% maximum MP.
-Tyoe | Condition
+Type | Condition
 --- | ---
 Standard skills | per cast
 Keydown skills | per hit
