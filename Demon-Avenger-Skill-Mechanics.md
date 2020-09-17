@@ -10,5 +10,4 @@ star | hp per star
 251~270 | 146
 271~290 | 148
 291~310 | 150
-
-311~ +2 every 10 stars(estimated)
+311~ | +2 every 10 stars(estimated)
