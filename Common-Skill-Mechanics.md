@@ -6,5 +6,6 @@ Standard skills | per cast
 Ball skills | per cast
 Keydown skills | per hit
 Summon skills | per cast
+Multiple skills in one cast | ?
 Repeat(psdSkill) | ?
 Repeat(multiAttackInfo) | ?
