@@ -4,8 +4,14 @@ Type | Consume Timing
 --- | ---
 Standard skills | per cast
 Ball skills | per cast
-Keydown skills | per hit
+Keydown skills | per tick
 Summon skills | per cast
 Multiple skills in one cast | ?
-Repeat(psdSkill) | ?
+Repeat(psdSkill) | per repeat
 Repeat(multiAttackInfo) | ?
+
+psdSkill
+* Mist Eruption
+
+multiAttackInfo
+* ?
