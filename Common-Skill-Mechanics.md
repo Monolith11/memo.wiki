@@ -10,8 +10,9 @@ Multiple skills in one cast | ?
 Repeat(psdSkill) | per occur
 Repeat(multiAttackInfo) | ?
 
-Multiple skills in one cast
+Technically multiple skills in one cast
 * Elemental Blast
+* Poison Nova & Poison Nova (Explode)
 
 psdSkill
 * Mist Eruption
