@@ -10,6 +10,9 @@ Multiple skills in one cast | ?
 Repeat(psdSkill) | per occur
 Repeat(multiAttackInfo) | ?
 
+Multiple skills in one cast
+* Elemental Blast
+
 psdSkill
 * Mist Eruption
 
