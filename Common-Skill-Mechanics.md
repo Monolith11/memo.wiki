@@ -7,7 +7,7 @@ Ball skills | per cast
 Keydown skills | per tick
 Summon skills | per cast
 Multiple skills in one cast | ?
-Repeat(psdSkill) | per cast + per repeat
+Repeat(psdSkill) | per occur
 Repeat(multiAttackInfo) | ?
 
 psdSkill
