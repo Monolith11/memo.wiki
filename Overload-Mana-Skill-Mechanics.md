@@ -11,7 +11,7 @@ Repeat(psdSkill) | per occur
 Repeat(multiAttackInfo) | ?
 Poison Nova | per cast & per mist eruption cast
 Thunder Break 1~8 | ?
-Flame Discharge (Fox) 8~16 | ?
+Flame Discharge (Fox) | ?
 Elemental Blast 1~4 | ?
 Revelation Orb | ?
 Psychic Bullet (Black Hole) | ?
