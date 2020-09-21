@@ -7,22 +7,19 @@ Ball skills | per cast
 Keydown skills | per tick
 Tile skills | ?
 Summon skills | per cast
-Multiple skills in one cast | ?
 Repeat(psdSkill) | per occur
 Repeat(multiAttackInfo) | ?
+Poison Nova | per cast & per mist eruption cast
+Thunder Break 1~8 | ?
+Flame Discharge (Fox) 8~16 | ?
+Elemental Blast 1~4 | ?
 Revelation Orb | ?
-Psychic Bullet (Blackhole) | ?
+Psychic Bullet & Psychic Bullet (Black Hole) | ?
 Psychic Shot | ?
 Ever Psychic | ?
 Train | ?
 Javelin | ?
 Spectrum | ?
-
-Technically multiple skills in one cast
-* Poison Nova & Poison Nova (Explode)
-* Thunder Break
-* Flame Discharge (Fox)
-* Elemental Blast
 
 psdSkill
 * Mist Eruption
