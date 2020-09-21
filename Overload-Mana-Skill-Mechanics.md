@@ -7,12 +7,13 @@ Ball | per cast
 Keydown | per tick
 Tile | ?
 Summon | per cast
-Repeat(psdSkill) | per occur
-Repeat(multiAttackInfo) | ?
-Poison Nova | per cast & per mist eruption cast
+Mist Eruption | per occur
+Poison Nova | per cast & per Mist Eruption cast
 Thunder Break 1~8 | ?
+Flame Discharge (Lion) | ?
 Flame Discharge (Fox) | ?
 Elemental Blast 1~4 | ?
+Baptism of Light and Darkness | ?
 Revelation Orb | ?
 Psychic Bullet (Black Hole) | ?
 Psychic Shot | ?
@@ -20,10 +21,3 @@ Ever Psychic | ?
 Train | ?
 Javelin | ?
 Spectrum | ?
-
-psdSkill
-* Mist Eruption
-* Baptism of Light and Darkness
-
-multiAttackInfo
-* Flame Discharge (Lion)
