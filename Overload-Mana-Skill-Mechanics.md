@@ -14,7 +14,7 @@ Thunder Break 1~8 | ?
 Flame Discharge (Fox) 8~16 | ?
 Elemental Blast 1~4 | ?
 Revelation Orb | ?
-Psychic Bullet & Psychic Bullet (Black Hole) | ?
+Psychic Bullet (Black Hole) | ?
 Psychic Shot | ?
 Ever Psychic | ?
 Train | ?
