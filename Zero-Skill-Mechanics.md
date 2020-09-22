@@ -5,8 +5,8 @@ Refer to: Alpha / Beta / Current
 Code | Skill Name | Condition | Refer to
 --- | --- | --- | ---
 a13 | Shadow Strike (Projectile) | Normal | Current
-a22 | Spin Cutter (Projectile) | Normal | Alpha (if Spin Cutter hit, hit twice)
-a22 | Spin Cutter (Projectile) | Assist | Alpha (if Spin Cutter hit, hit twice)
+a22 | Spin Cutter (Projectile) | Normal | Alpha
+a22 | Spin Cutter (Projectile) | Assist | Alpha
 a31 | Rolling Curve (Projectile) | Normal | Impossible to check(so Alpha)
 a31 | Rolling Curve (Projectile) | Assist | Alpha (and hit twice)
 a32 | Rolling Assaulter (Projectile) | Normal | Impossible to check(so Alpha)
