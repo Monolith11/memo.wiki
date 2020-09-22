@@ -9,6 +9,7 @@ Tile | ?
 Summon | per cast
 Mist Eruption | per occur
 Poison Nova | per cast & per Mist Eruption cast
+Poison Chain (Explode) | ?
 Thunder Break 1~8 | ?
 Flame Discharge (Lion) | ?
 Flame Discharge (Fox) | ?
