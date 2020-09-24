@@ -1,7 +1,7 @@
 # Stroke 1 Final Damage for continuously attack skills
 Skill Name | Condition
 --- | ---
-Wingdagger | each hit
+Wingdagger | each hit can consume buff and apply final damage
 Bomb | it has delay for explode
 Bat | only first hit
 Tough Hustle | only first hit
