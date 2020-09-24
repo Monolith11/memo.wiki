@@ -7,7 +7,7 @@ Ball | per cast
 Keydown | per tick
 Tile | ?
 Summon | per cast
-Mist Eruption | per occur
+Mist Eruption | per cast
 Poison Nova | per cast & per Mist Eruption cast
 Poison Chain (Explode) | ?
 Thunder Break 1~8 | ?
