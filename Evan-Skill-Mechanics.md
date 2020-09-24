@@ -16,3 +16,6 @@ time | skill
 0 | Circle of Mana 1
 180 | Circle of Mana 2
 450 | Spiral of Mana
+
+# Swift of Wind
+If hit single target, all attacks receive final damage penalty.
