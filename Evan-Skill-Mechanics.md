@@ -46,7 +46,7 @@ Imperial Breath | none
 
 Swift of Wind, Dive of Thunder, Breath of Earth and Imperial Breath is using normal formula like `rounddown(time/attack interval + 1)`.  
 For Breath of Earth, it's required to wait for 360ms before first hit, so formula will be  `rounddown((time-360)/attack interval + 1)`.  
-For Imperial Breath, it's required to wait for 820ms before first hit, but it doesn't corrupt base duration, so formula will be  `rounddown(time/attack interval + 1)`.  
+For Imperial Breath, it's required to wait for 820ms before first hit, but it doesn't corrupt base duration, and seems no +1, so formula will be  `rounddown(time/attack interval)`.  
 
 This list is showing cancelable delay for each skill.
 Skill | Base delay | Last Tick Timing | Cancelable Delay
