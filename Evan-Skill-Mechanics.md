@@ -29,7 +29,7 @@ Some Mir skills are controlled by **common.variableReact**.
 All ticks are used to hit -> delay.  
 But some timing does not deal damage.  
 
-This list is showing common.variableReact.x.delay+30. **(x)** means no damage on that tick.
+This list is showing **common.variableReact.x.delay**+30. **(x)** means no damage on that tick.
 Skill | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
 Dragon Swift | 570 | 570 | 570 | 600 | 570 | 600
