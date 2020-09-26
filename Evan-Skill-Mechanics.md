@@ -48,16 +48,16 @@ For Breath of Earth, it's required to wait for 360ms before first hit, so formul
 For Imperial Breath, it's required to wait for 820ms before first hit, but it doesn't corrupt base duration, and seems no +1, so formula will be  `rounddown(time/attack interval)`.  
 
 This list is showing cancelable delay for each skill.
-Skill | Base delay | Last Tick Timing | Cancelable Delay
---- | --- | --- | ---
-Dragon Swift | 3510 | 2910 | 600
-Swift of Wind | 3600 | 3570 | 30
-Swift of Thunder | 3360 | 2070 | 1290
-Dragon Dive | 3690 | 3390 | 300
-Dive of Thunder | 3420 | 2880 | 540
-Dive of Earth | 3000 | 1950 | 1050
-Dragon Breath | 2910 | 2730 | 180
-Breath of Wind | 3330 | 2730 | 600
-Breath of Earth | 3420 | 3060 | 360
-Dragon Break | 2580 | 1680 | 900
-Imperial Breath | 5810 | 4660 | 1150
+Skill | Max Tick | Base delay | Last Tick Timing | Cancelable Delay
+--- | --- | --- | --- | ---
+Dragon Swift | 6 | 3510 | 2910 | 600
+Swift of Wind | 8 | 3600 | 3570 | 30
+Swift of Thunder | 5 | 3360 | 2070 | 1290
+Dragon Dive | 9 | 3690 | 3390 | 300
+Dive of Thunder | 5 | 3420 | 2880 | 540
+Dive of Earth | 4 | 3000 | 1950 | 1050
+Dragon Breath | 8 | 2910 | 2730 | 180
+Breath of Wind | 8 | 3330 | 2730 | 600
+Breath of Earth | 7 | 3420 | 3060 | 360
+Dragon Break | 7 | 2580 | 1680 | 900
+Imperial Breath | 16 | 5810 | 4660 | 1150
