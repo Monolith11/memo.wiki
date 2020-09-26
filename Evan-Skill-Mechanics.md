@@ -25,9 +25,8 @@ Descrition says it's Fusion Skill but doesn't create magic debris.
 
 # Delay
 Some Mir skills are controlled by **common.variableReact**.  
-**common.variableReact.delay** is used for damage appear timing and received +30ms.  
-All ticks are used to hit -> delay.  
-But some timing does not deal damage.  
+**common.variableReact.delay**+30 is used for damage appear timing.  
+All ticks are hit first then apply delay, but certain timing does not deal damage.  
 
 This list is showing **common.variableReact.x.delay**+30. **(x)** means no damage on that tick.
 Skill | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
