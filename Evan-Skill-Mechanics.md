@@ -48,7 +48,7 @@ Swift of Wind, Dive of Thunder, Breath of Earth and Imperial Breath is using nor
 For Breath of Earth, it's required to wait for 360ms before first hit, so formula will be  `rounddown((time-360)/attack interval + 1)`.  
 For Imperial Breath, it's required to wait for 820ms before first hit, but it doesn't corrupt base duration, so formula will be  `rounddown(time/attack interval + 1)`.  
 
-This list is showing that which skill is efficient to cancel remaining delay with Return.
+This list is showing cancelable delay for each skill.
 Skill | Base delay | Last Tick Timing | Cancelable Delay
 --- | --- | --- | ---
 Dragon Swift | 3510 | 2910 | 600
