@@ -19,3 +19,6 @@ time | skill
 
 # Swift of Wind
 If hit single target, all attacks receive final damage penalty.
+
+# Breath - Return
+Descrition says it's Fusion Skill but doesn't create magic debris.
