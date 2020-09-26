@@ -62,5 +62,5 @@ Dive of Earth | 4 | 3000 | 1950 | 1050
 Dragon Breath | 8 | 2910 | 2730 | 180
 Breath of Wind | 8 | 3330 | 2730 | 600
 Breath of Earth | 7 | 3420 | 3060 | 360
-Dragon Break | 7 | 2580 | 1680 | 900
+Dragon Break | 6 | 2580 | 1680 | 900
 Imperial Breath | 16 | 5810 | 4660 | 1150
