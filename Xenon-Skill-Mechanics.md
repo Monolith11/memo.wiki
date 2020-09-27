@@ -13,5 +13,8 @@ Green | 1.4x | 1080+120ms
 Purple | 1.15x | 1080+120ms
 Fusion | 1.2x | **1200**ms
 
-Hologram Graffiti: Fusion is affected by summon duration but only apply to base duration.  
+# Hologram Graffiti: Fusion
+This skill is affected by summon duration even V skill but only apply to base duration.  
 With summon duration 10%, total duration is `30 * 1.1 + 10(hyper) = 43`.
+
+Fastest attack interval is 210ms. This is shared between ball hit and area attack.
