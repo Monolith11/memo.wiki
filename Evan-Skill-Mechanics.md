@@ -21,7 +21,7 @@ time | skill
 If hit single target, all attacks receive final damage penalty.
 
 # Breath - Return
-Descrition says it's Fusion Skill but doesn't create magic debris.
+Description says it's Fusion Skill but doesn't create magic debris.
 
 # Zodiac Ray
 Magic Debris can charge more than 1 power per cast if projectiles hit seperately.
