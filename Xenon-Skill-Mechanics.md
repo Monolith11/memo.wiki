@@ -7,8 +7,8 @@ Purple | 1x | 1080+120ms | 360ms
 Fusion | 1x | 1800ms | 210ms
 
 with ball speed hyper
-Skill | Ball Speed | summoned
---- | --- | ---
+Skill | Ball Speed | summoned | fastest attack interval
+--- | --- | --- | ---
 Green | 1.4x | 1080+120ms | 210ms
 Purple | 1.15x | 1080+120ms | 360ms
 Fusion | 1.2x | **1200**ms | 210ms
