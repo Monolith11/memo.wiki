@@ -1,6 +1,6 @@
 # Freezer
-The Freezer has a range of 280, but once started attack, it will continue to attack for at least 400 distances.  
-So you can incorporate Freezer into Marksman's damage calculation.  
+This skill has 280 search range, but once started attack, it will continue to attack for at least 400 distance.  
+So assuming Freezer ON is almost safe.  
 In actual game play, since bosses sometime become untargetable, it seems good to set the operating rate.
 
 # Charged Arrow
