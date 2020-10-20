@@ -10,7 +10,7 @@ Summon | per cast
 Mist Eruption | per cast
 Poison Nova | per cast & per Mist Eruption cast
 Poison Chain (Explode) | ?
-Thunder Break 1~8 | ?
+Thunder Break | per cast
 Flame Discharge (Lion) | ?
 Flame Discharge (Fox) | ?
 Elemental Blast 1~4 | ?
