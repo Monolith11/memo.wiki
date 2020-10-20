@@ -14,7 +14,7 @@ Thunder Break | per cast
 Flame Discharge (Lion) | ?
 Flame Discharge (Fox) | ?
 Elemental Blast 1~4 | ?
-Baptism of Light and Darkness | ?
+Baptism of Light and Darkness | per cast
 Revelation Orb | ?
 Psychic Bullet (Black Hole) | ?
 Psychic Shot | ?
