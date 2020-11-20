@@ -37,6 +37,6 @@ Not apply
 * Yosuzume
 
 ## Formula
-`(1 + permanent damage%) * (1 + Kasen damage%) * ~`
+`(1 + Permanent Damage%) * (1 + Kasen Damage%) * ~`
 
-Kishin in GMS: `(1 + permanent damage%) * (1 + Kasen damage% + Nightghost Guide Damage%p) * ~`
+Kishin in GMS: `(1 + Permanent Damage%) * (1 + Kasen Damage% + Nightghost Guide Damage%p) * ~`
