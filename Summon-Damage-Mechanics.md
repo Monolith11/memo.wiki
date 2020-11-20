@@ -17,6 +17,7 @@ Apply
 
 Not apply
 * Critical
+* Non-Permanent Damage%
 * Damage% from potential
 * Normal Monster Damage%
 * Boss Monster Damage%
