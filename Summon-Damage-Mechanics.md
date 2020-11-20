@@ -10,6 +10,7 @@ Certain skills deal Summon Damage
 
 Apply
 * Mastery
+* Permanent Damage%
 * Elemental Resistance
 * Star Force/Arc/Dojo Field Bonus/Penalty
 * Some Final Damage
