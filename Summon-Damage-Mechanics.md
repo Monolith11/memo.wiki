@@ -2,19 +2,40 @@
 Certain skills deal Summon Damage
 - Soul Weapon
 - Kishin Shoukan
-- Ghost Yaksha Boss
+- 1st~4th Ghost Yaksha
 - Spirit's Domain
 
-Common
-* Mastery is applied.
-* Critical, Normal/boss monster damage%, some final damage, level difference bonus/penalty, defense rate are not applied.
-* Damage% from potential is not applied.
-* Elemental Resist, Star/Arcane bonus/penalty are applied.
-* Ignore Elemental Resist is not applied.
-* Spirit's Domain and Princess Sakuno's Blessing final damage is applied.
-* Haku's and Yosuzume's final damage are not applied.
+## Common
 * Final MATT from Elemental Blessing is doubled in GMS/MSEA.
 
+Apply
+* Mastery
+* Elemental Resistance
+* Star Force/Arc/Dojo Field Bonus/Penalty
+* Some Final Damage
+* Level Difference Penalty (in Reboot [#112](https://github.com/Monolith11/memo/issues/112))
+
+Not apply
+* Critical
+* Damage% from potential
+* Normal Monster Damage%
+* Boss Monster Damage%
+* Defense Rate
+* Ignore Elemental Resistance
+* Some Final Damage
+* Level Difference Bonus
+
+## Final Damage relationship
+
+Apply
+* Spirit's Domain
+* Princess Sakuno's Blessing
+
+Not apply
+* Haku
+* Yosuzume
+
 ## Formula
-`(1 + permanent damage%) * (1 + Kasen damage%) * ~`  
+`(1 + permanent damage%) * (1 + Kasen damage%) * ~`
+
 Kishin in GMS: `(1 + permanent damage%) * (1 + Kasen damage% + Nightghost Guide Damage%p) * ~`
