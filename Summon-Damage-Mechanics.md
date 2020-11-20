@@ -13,11 +13,8 @@ Common
 * Ignore Elemental Resist is not applied.
 * Spirit's Domain and Princess Sakuno's Blessing final damage is applied.
 * Haku's and Yosuzume's final damage are not applied.
+* Final MATT from Elemental Blessing is doubled in GMS/MSEA.
 
-## GMS
-Final MATT from Elemental Blessing is doubled.  
-`Kishin: (1 + permanent damage%) * (1 + Kasen damage% + Nightghost Guide Damage%p) * ~`  
-`Other: (1 + permanent damage%) * (1 + Kasen damage%) * ~`
-
-## JMS
-`(1 + permanent damage%) * (1 + Kasen damage%) * ~`
+## Formula
+`(1 + permanent damage%) * (1 + Kasen damage%) * ~`  
+Kishin in GMS: `(1 + permanent damage%) * (1 + Kasen damage% + Nightghost Guide Damage%p) * ~`
