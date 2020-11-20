@@ -38,8 +38,12 @@ Not apply
 * Yosuzume
 
 ## Formula
+Almost same with character damage. Just some elements are not applied.  
+`(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * (1 + Permanent Damage%) * Elemental Resistance * Field Multiplier * Final Damage * Level Difference Penalty`
+
+### Kanna's Kasen
 You can consider that Kasen has hidden Summon Damage Multiplier with same value as Damage%.  
-`(1 + Permanent Damage%) * (1 + Kasen Damage%) * ~`
+`~ * (1 + Permanent Damage%) * (1 + Kasen Damage%) * ~`
 
 Kishin in GMS, Nightghost Guide also have hidden Summon Damage Multiplier with same value as Damage%p.  
-`(1 + Permanent Damage%) * (1 + Kasen Damage% + Nightghost Guide Damage%p) * ~`
+`~ * (1 + Permanent Damage%) * (1 + Kasen Damage% + Nightghost Guide Damage%p) * ~`
