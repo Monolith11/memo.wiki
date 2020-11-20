@@ -38,6 +38,8 @@ Not apply
 * Yosuzume
 
 ## Formula
+You can consider that Kasen has hidden Summon Damage Multiplier with same value as Damage%.  
 `(1 + Permanent Damage%) * (1 + Kasen Damage%) * ~`
 
-Kishin in GMS: `(1 + Permanent Damage%) * (1 + Kasen Damage% + Nightghost Guide Damage%p) * ~`
+Kishin in GMS, Nightghost Guide also have hidden Summon Damage Multiplier with same value as Damage%p.  
+`(1 + Permanent Damage%) * (1 + Kasen Damage% + Nightghost Guide Damage%p) * ~`
