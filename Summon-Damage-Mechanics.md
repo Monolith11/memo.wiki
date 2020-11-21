@@ -39,7 +39,7 @@ Not apply
 
 ## Formula
 Almost same with character damage. Just some elements are not applied.  
-`(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * (1 + Permanent Damage%) * Elemental Resistance * Field Multiplier * Final Damage * Level Difference Penalty`
+`(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * Skill Multiplier * (1 + Permanent Damage%) * Final Damage * Elemental Resistance * Field Multiplier * Level Difference Penalty`
 
 ### Kanna's Kasen
 You can consider that Kasen has hidden Summon Damage Multiplier with same value as Damage%.  
