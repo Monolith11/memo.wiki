@@ -1,6 +1,7 @@
 # Mana
 ## Shikigami Doppelganger
 Only refer to actual Mana spent.  
+After reached max stacks, activates its attack effect, then stack become 0 which means it doesn't compensate overcharged stacks and you can't charge stack for 5 seconds(didn't check that it's affected by CDR).
 * Vanquisher's Charm charges additional 30 mana per sec like description says.
 * Exception: If you stop 4th V manually, charges stack for 4th V's Mana cost.
 ## Spirit's Domain
