@@ -16,3 +16,6 @@ Tengu Strike doesn't have its own action but it has hidden delay which is affect
 ## Estimated Hidden Delay
 First use: 240ms + ping  
 Second use: 30ms + ping
+
+# Summon Damage
+Certain skills deal [Summon Damage](https://github.com/Monolith11/memo/wiki/Summon-Damage-Mechanics).
