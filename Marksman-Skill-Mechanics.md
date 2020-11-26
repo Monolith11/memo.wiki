@@ -17,4 +17,4 @@ Need confirmation
 |Weakness Finding|O|O|O|O|O|O|O|O|X||X|
 |Lastman Standing|O|O|O|O|O|O|O|O|X||X|
 |Additional Bolt|O|-|O|O|O|O|O|-|X||X|
-|Confirmed||||||||O|O|||
+|Confirmed|O|||||||O|O|||
