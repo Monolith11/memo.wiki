@@ -41,6 +41,7 @@ e.g. b41 b42 b43 will have an additional 180ms delay.
 a11, a12, b11, a21, b21, a31, b31, a41, a42, b41 doesn't apply skipActionFrame.  
 On the other hand, skills that has property that called as "isAuto", can apply skipActionFrame as well.  
 a32 always have 630(not included +60) delay. (Couldn't find any reason)  
+You can cancel b11 after 360ms(not inlucded +60, and AS will apply)
 
 with AS2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
 
