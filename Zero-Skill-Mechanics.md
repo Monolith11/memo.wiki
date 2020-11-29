@@ -35,13 +35,12 @@ e.g.
 Alpha's assist AS have 6 - 2(from Beta's sword mastery) - other buffs  
 Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs  
 
-Assist delay has additional 60ms to pre delay for every skill cast.  
-e.g. b41 b42 b43 will have an additional 180ms delay.  
+Assist delay has additional 60ms to pre delay for first skill of assist and if you moved between skill.  
 
 a11, a12, b11, a21, b21, a31, b31, a41, a42, b41 doesn't apply skipActionFrame.  
 On the other hand, skills that has property that called as "isAuto", can apply skipActionFrame as well.  
+There's special case, b11 can be canceled by b12 after 360ms(can apply AS) because of a12 has skipFrame property for assist.
 a32 always have 630(not included +60) delay. (Couldn't find any reason)  
-You can cancel b11 after 360ms(not inlucded +60, and AS will apply)
 
 with AS2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
 
@@ -50,16 +49,14 @@ time | skill | time | skill
 0 | a41 | 0 | b41 pre delay
  | | | 60 | b41
 420 | a42 | |
- | | | 690 | b42 pre delay
- | | | 750 | b42
+ | | | 690 | b42
 900 | a43 | |
- | | | 1110 | b42(Shockwave)
- | | | 1320 | b43 pre delay
- | | | 1380 | b43
+ | | | 1050 | b42(Shockwave)
+ | | | 1260 | b43
 1590 | end of a43 | |
- | | | 2070 | b43(Shockwave)
- | | | 2070 | b43(Electric Area)
- | | | 2460 | end of b43
+ | | | 1950 | b43(Shockwave)
+ | | | 1950 | b43(Electric Area)
+ | | | 2340 | end of b43
 
 # Assist Time
 2.6s Assistable duration  
