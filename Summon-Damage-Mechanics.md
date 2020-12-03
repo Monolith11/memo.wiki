@@ -6,7 +6,7 @@ Certain skills deal Summon Damage
 - Spirit's Domain
 
 ## Common
-* Final MATT from Elemental Blessing is doubled in GMS/MSEA.
+* Final MATT from Elemental Blessing is doubled in GMS/MSEA. Not in JMS.
 
 Apply
 * Mastery
