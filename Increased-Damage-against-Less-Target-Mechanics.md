@@ -1,0 +1,1 @@
+Increasing maximum target does not increase this bonus.
