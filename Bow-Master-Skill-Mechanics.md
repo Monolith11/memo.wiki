@@ -2,9 +2,9 @@
   | Hurricane | Magic Arrow | Arrow Rain | Illusion Arrow(A) | Quiver Barrage | Optical Illusion | Guided Arrow | Spider In Mirror
 :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
 Final Attack | O | - | X | O | X | X | X | X
-Magic Arrow | O | - | O | X | X | O | O | X
-Mortal Blow | O | O | O | X | O | O | O | O
-Armor Piercing | O | X | X | X | X | X | O | O
+Magic Arrow | O | - | O | X | O | O | O | X
+Mortal Blow | O | X | O | X | O | O | O | O
+Armor Piercing | O | X | O | X | X | O | O | O
 Illusion Arrow(P) | O | X| X | - | X | X | X  | X
 
 # Illusion Arrow
