@@ -4,7 +4,7 @@
 Final Attack | O | - | X | O | X | X | X | X
 Magic Arrow | O | - | O | X | O | O | O | X
 Mortal Blow | O | X | O | X | O | O | O | O
-Armor Piercing | O | X | O | X | X | O | O | O
+Armor Piercing | O | X | O | X | O | O | O | O
 Illusion Arrow(P) | O | X| X | - | X | X | X  | X
 
 # Illusion Arrow
