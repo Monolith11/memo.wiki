@@ -6,7 +6,7 @@ Adds internal stack for each hit except for final attack.
 * Even Ice Block can cause stack.
 
 Ice Block will trigger every certain skills(almost every direct attack skills) hit.  
-* Hunter's Targetting cause 5 hit
+* Hunter's Targeting cause 7 hit
 * Brandish Maha cause 2 hit
 
 ## Ice Block triggering skills
