@@ -44,7 +44,7 @@ GMS: `(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * Skill Multiplier * (1 +
 non-GMS: `(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * Skill Multiplier * (1 + Permanent Damage%) * Final Damage * Elemental Resistance * Field Multiplier * Level Difference Penalty`
 
 ### Kanna's Kasen
-You can consider that Kasen has hidden Summon Damage Multiplier with same value as Damage%.  
+You can think that Kasen has hidden Summon Damage Multiplier with same value as Damage%.  
 GMS: `~ * (1 + Permanent Damage%) * (1 + Permanent Damage% + Kasen Damage%) * ~`  
 non-GMS: `~ * (1 + Permanent Damage%) * (1 + Kasen Damage%) * ~`
 
