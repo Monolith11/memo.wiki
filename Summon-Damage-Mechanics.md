@@ -46,7 +46,7 @@ non-GMS: `(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * Skill Multiplier * 
 ### Kanna's Kasen
 You can consider that Kasen has hidden Summon Damage Multiplier with same value as Damage%.  
 GMS: `~ * (1 + Permanent Damage%) * (1 + Permanent Damage% + Kasen Damage%) * ~`
-non-GMS: GMS: `~ * (1 + Permanent Damage%) * (1 + Kasen Damage%) * ~`
+non-GMS: `~ * (1 + Permanent Damage%) * (1 + Kasen Damage%) * ~`
 
 Kishin in GMS, Nightghost Guide also have hidden Summon Damage Multiplier with same value as Damage%p.  
 `~ * (1 + Permanent Damage%) * (1 + Permanent Damage% + Kasen Damage% + Nightghost Guide Damage%p) * ~`
