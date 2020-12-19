@@ -1,4 +1,6 @@
 # Hologram Graffiti
+**Default ball speed is different for each color.**
+
 no ball speed hyper
 Skill | Ball Speed | summoned | fastest attack interval
 --- | --- | --- | ---
