@@ -39,11 +39,13 @@ Not apply
 
 ## Formula
 Almost same with character damage. Just some elements are not applied.  
-`(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * Skill Multiplier * (1 + Permanent Damage%) * Final Damage * Elemental Resistance * Field Multiplier * Level Difference Penalty`
+Permanent Damage% is applied twice in GMS.  
+GMS: `(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * Skill Multiplier * (1 + Permanent Damage%) * (1 + Permanent Damage%) * Final Damage * Elemental Resistance * Field Multiplier * Level Difference Penalty`  
+non-GMS: `(Main Stat * 4 + Sub Stat) * ATT / 100 * Mastery * Skill Multiplier * (1 + Permanent Damage%) * Final Damage * Elemental Resistance * Field Multiplier * Level Difference Penalty`
 
 ### Kanna's Kasen
 You can consider that Kasen has hidden Summon Damage Multiplier with same value as Damage%.  
-`~ * (1 + Permanent Damage%) * (1 + Kasen Damage%) * ~`
+`~ * (1 + Permanent Damage%) * (1 + Permanent Damage% + Kasen Damage%) * ~`
 
 Kishin in GMS, Nightghost Guide also have hidden Summon Damage Multiplier with same value as Damage%p.  
-`~ * (1 + Permanent Damage%) * (1 + Kasen Damage% + Nightghost Guide Damage%p) * ~`
+`~ * (1 + Permanent Damage%) * (1 + Permanent Damage% + Kasen Damage% + Nightghost Guide Damage%p) * ~`
