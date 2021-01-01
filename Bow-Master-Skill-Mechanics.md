@@ -15,6 +15,6 @@ Description says after 10 attacks but actually required 11 attacks.
 # Armor Piercing
 Armor Piercing's remaining cooldown is reduced by 1 sec per certain skills hit but only while remaining cooldown is more than 1 sec.  
 e.g.  
-7s -> 6s
+7s -> 6s  
 1.4s -> 0.4s  
 0.6s -> 0.6s (unchanged)
