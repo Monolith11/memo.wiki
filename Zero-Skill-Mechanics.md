@@ -31,7 +31,7 @@ sr | Shadow Rain | Normal | Current
 
 # Assist Delay
 Assist's AS is based on their own weapon, but reduced by current character's AS reduce value.  
-They changed AS from Beta's sword mastery to same number with Alpha's, so this specification doesn't matter in actual play atm.
+They changed AS from Beta's sword mastery to same number with Alpha's, so this specification doesn't matter in actual play atm.  
 e.g.  
 Alpha's assist AS have 6 - 3(from Beta's sword mastery) - other buffs  
 Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs  
