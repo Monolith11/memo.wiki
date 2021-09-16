@@ -9,7 +9,7 @@ Keydown | per tick
 Tile | ?
 Summon | per cast
 Mist Eruption | per cast
-Poison Nova | per cast & per Mist Eruption cast
+Poison Nova | per cast + on explode caused by Mist Eruption
 Poison Chain (Explode) | ?
 Thunder Break | per cast
 Peace Maker | ?
