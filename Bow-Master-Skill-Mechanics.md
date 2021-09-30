@@ -3,8 +3,7 @@
 :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
 Final Attack | O | - | X | O | X(even O in client) | X | X | X | X
 Magic Arrow | O | - | O | X | X | O | O | O | X
-Mortal Blow | O | X | O | X | X | O | O | O | O
-Armor Piercing | O | X | ? | O | X | ? | ? | ? | X
+Mortal Blow & Armor Piercing | O | X | X | O | X | X | X | X | X
 Illusion Arrow(P) | O | X | X | X | - | X | X | X  | X
 
 ※only reduce cooldown
