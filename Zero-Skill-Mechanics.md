@@ -30,48 +30,59 @@ sr | Shadow Rain | Normal | Current
 54 | Ego Weapon | Normal | Current
 
 # Assist Delay
-Assist's AS is based on their own weapon, but reduced by current character's AS reduce value.  
-They changed AS from Beta's sword mastery to same number with Alpha's, so this specification doesn't matter in actual play atm.  
-e.g.  
-Alpha's assist AS have 6 - 3(from Beta's sword mastery) - other buffs  
-Beta's assist AS have 8 - 3(from Alpha's sword mastery) - other buffs  
+Assist's AS is based on their own weapon(Alpha = 6, Beta = 8) and apply AS buff normally.
 
-Assist delay has additional 60ms to pre delay for first skill of assist and if you moved between skill.  
+Assist delay has additional 60ms pre delay for first skill of assist and first skill of assist after moved by walk yourself.
 
 a11, a12, b11, a21, b21, a31, b31, a41, a42, b41 doesn't apply skipActionFrame.  
 On the other hand, skills that has property that called as "isAuto", can apply skipActionFrame as well.  
-There's special case, b11 can be canceled by b12 after 360ms(can apply AS) because of a12 has skipFrame property for assist.
-a31 always have 1110ms delay. (Couldn't find any reason)  
-a32 always have 600ms delay. (Couldn't find any reason)  
+Specially b11 can be canceled by b12 after 360ms(can apply AS) because of a12 has skipFrame property for assist.
+a31 always have 1050ms delay. (Couldn't find any reason)
 
-with AS2, if you used a41 a42 a43 as main attack, and b41 b42 b43 as assist, result will be like this.
+For skills that have additional attacks, they can't be occured if occur timing is later than end of assist duration.  
+e.g. If assist character used b12 at near end of assist, shockwave doesn't occur.
 
-time | skill | time | skill
+## Queue System
+If main character used skill while assist character is on action, linked assist skill is thrown to the queue.  
+Assist character is guaranteed to use queued skill unless assist duration is over.  
+Additionally, if the queue received second skill, assist character cancels current action then use first queued skill.  
+- Delay of a32 is reduced to 0ms if canceled a31 with this way.
+
+### Examples
+
+with AS2, if main character used a11 a12 a13 a11 a12 a13 a11 a12 a13, result will be like this.
+
+time | main skill | assist skill | queue
 --- | --- | --- | ---
-0 | a41 | 0 | b41 pre delay
- | | | 60 | b41
-420 | a42 | |
- | | | 690 | b42
-900 | a43 | |
- | | | 1050 | b42(Shockwave)
- | | | 1260 | b43
-1590 | end of a43 | |
- | | | 1950 | b43(Shockwave)
- | | | 1950 | b43(Electric Area)
- | | | 2340 | end of b43
+0 | a11 | assist start delay | b11
+60 | | b11 |
+330 | a12 | b12 |
+690 | a13 | | b11
+900 | | b11 |
+1020 | a11 | | b11
+1350 | a12 | b11 | b12
+1620 | | b12 |
+1710 | a13 | | b11
+2040 | a11 | b11 | b11
+2370 | a12 | b11 | b12
+2640 | | b12(no shockwave) |
+2730 | a13 | | b11
+3060 | end | |
 
 # Assist Time
-2.6s Assistable duration  
-3.1s cooldown
+Duration: 3s (estimated)  
+Cooldown: 3s + ping * 4 (estimated)
 
 # Critical Bind / Divine Leer
-Critical Bind is not applied if skills used as assist.  
-Divine Leer is applied if skills used as assist.
+Can't apply Critical Bind if skills used as assist.  
+Can apply Divine Leer if skills used as assist.
 
 # Delay Cancel
 1. Make assist cooldown
 1. Use skill
 1. After assist cooldown ends, you can cancel delay by using assist
+
+This trick doesn't affect assist delay.
 
 Cancelable skills: Any skill, except for Joint Attack(maybe)
 
