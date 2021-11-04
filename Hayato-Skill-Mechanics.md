@@ -1,4 +1,4 @@
-*Actual Effect
+# Actual Effect
 Skill | Description | Actual Effect
 --- | --- | ---
 Battoujutsu Combo | Att% | Damage%
