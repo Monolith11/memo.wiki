@@ -8,9 +8,9 @@ a13 | Shadow Strike (Projectile) | Normal | Current
 a22 | Spin Cutter (Projectile) | Normal | Alpha
 a22 | Spin Cutter (Projectile) | Assist | Alpha
 a31 | Rolling Curve (Projectile) | Normal | Impossible to check(so Alpha)
-a31 | Rolling Curve (Projectile) | Assist | Alpha (and hit twice)
+a31 | Rolling Curve (Projectile) | Assist | Alpha (fires twice)
 a32 | Rolling Assaulter (Projectile) | Normal | Impossible to check(so Alpha)
-a32 | Rolling Assaulter (Projectile) | Assist | Alpha (and hit twice, fires twice)
+a32 | Rolling Assaulter (Projectile) | Assist | Alpha (fires twice)
 a41 | Wind Cutter (Tornado) | Normal | Current
 a41 | Wind Cutter (Tornado) | Assist | Current
 a43 | Storm Break (Tornado) | Normal | Current
