@@ -36,7 +36,7 @@ Assist delay has additional 60ms pre delay for first skill of assist and first s
 
 a11, a12, b11, a21, b21, a31, b31, a41, a42, b41 doesn't apply skipActionFrame.  
 On the other hand, skills that has property that called as "isAuto", can apply skipActionFrame as well.  
-Specially b11 can be canceled by b12 after 360ms(can apply AS) because of a12 has skipFrame property for assist.
+Specially b11 can be canceled by b12 after 360ms(can apply AS) because of a12 has skipFrame property for assist.  
 a31 always have 1050ms delay. (Couldn't find any reason)
 
 For skills that have additional attacks, they can't be occured if occur timing is later than end of assist duration.  
