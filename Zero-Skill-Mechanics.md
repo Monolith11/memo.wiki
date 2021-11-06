@@ -82,8 +82,6 @@ Can apply Divine Leer if skills used as assist.
 1. Use skill
 1. After assist cooldown ends, you can cancel delay by using assist
 
-This trick doesn't affect assist delay.
-
 Cancelable skills: Any skill, except for Joint Attack(maybe)
 
 # about cancel with not learned skill
